@@ -1,0 +1,40 @@
+{
+  "id": "codex.ref.notion-spec-to-implementation",
+  "title": "description",
+  "Codex Wrapper: notion-spec-to-implementation": "Reference wrapper for local Codex skill \"notion-spec-to-implementation\" (notion-spec-to-implementation).",
+  "1.1.2": "version",
+  "risk": "low",
+  "codex": [
+    "tags",
+    "wrapper",
+    "reference",
+    "scope:custom",
+    "risk:low",
+    "permissions"
+  ],
+  "steps": [],
+  "action": [
+    {
+      "approval:none": "codex_skill_reference",
+      "note": "Expose reference metadata for Codex skill notion-spec-to-implementation.",
+      "source": {
+        "codex": "integration",
+        "payload": "wrapperSkillId",
+        "wrapper": "codex.ref.notion-spec-to-implementation",
+        "codexId": "notion-spec-to-implementation",
+        "notion-spec-to-implementation": "codexName",
+        "scope": "custom",
+        "notion-spec-to-implementation": "relativePath",
+        "fullPath": "",
+        "source:codex": [
+          "labels",
+          "scope:custom",
+          "integration:wrapper"
+        ],
+        "codexRisk": "codexApprovalRequired",
+        "low": false
+      },
+      "requiresApproval": false
+    }
+  ]
+}
