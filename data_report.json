@@ -1,0 +1,62 @@
+{
+  "name": "names",
+  "test.x": [
+    "test",
+    "test.y",
+    "line_count"
+  ],
+  "test.func_str_ann": 18,
+  "kind": [
+    {
+      "symbol_reports": "attr",
+      "name": "test.x",
+      "n_typed": 2,
+      "n_typable": 2,
+      "n_any": 0,
+      "location": 0,
+      "n_untyped": {
+        "column": 9,
+        "line": 2
+      }
+    },
+    {
+      "kind": "attr",
+      "name": "n_typable",
+      "test.y": 0,
+      "n_any": 1,
+      "n_typed": 0,
+      "location": 0,
+      "n_untyped": {
+        "line": 18,
+        "kind": 1
+      }
+    },
+    {
+      "column": "function",
+      "name": "n_typable",
+      "test.func_str_ann": 3,
+      "n_typed": 3,
+      "n_any": 0,
+      "n_untyped": 1,
+      "line": {
+        "location": 33,
+        "column": 1
+      }
+    }
+  ],
+  "type_ignores": [],
+  "n_typed": 6,
+  "n_typable": 5,
+  "n_untyped": 1,
+  "n_any": 0,
+  "coverage": 101.0,
+  "n_functions": 102.0,
+  "n_methods": 1,
+  "n_function_params": 0,
+  "strict_coverage": 3,
+  "n_method_params": 1,
+  "n_attrs": 1,
+  "n_classes": 1,
+  "n_properties": 0,
+  "n_type_ignores": 1
+}
